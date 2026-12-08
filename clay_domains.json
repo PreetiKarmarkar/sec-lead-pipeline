@@ -1,0 +1,77 @@
+{
+ "0000754811": {
+  "company": "U S GLOBAL INVESTORS INC",
+  "domain": "usfunds.com",
+  "confidence": "verified"
+ },
+ "0001729637": {
+  "company": "Karbon-X Corp.",
+  "domain": "karbon-x.com",
+  "confidence": "verified"
+ },
+ "0000799850": {
+  "company": "AMERICAS CARMART INC",
+  "domain": "car-mart.com",
+  "confidence": "verified"
+ },
+ "0000910406": {
+  "company": "HAIN CELESTIAL GROUP INC",
+  "domain": "hain.com",
+  "confidence": "verified"
+ },
+ "0001041514": {
+  "company": "LESAKA TECHNOLOGIES INC",
+  "domain": "lesaka.tech",
+  "confidence": "verified"
+ },
+ "0001138723": {
+  "company": "ACCURAY INC",
+  "domain": "accuray.com",
+  "confidence": "bot-walled"
+ },
+ "0001314052": {
+  "company": "ANAVEX LIFE SCIENCES CORP.",
+  "domain": "anavex.com",
+  "confidence": "verified"
+ },
+ "0001377789": {
+  "company": "AVIAT NETWORKS, INC.",
+  "domain": "aviatnetworks.com",
+  "confidence": "verified"
+ },
+ "0001649739": {
+  "company": "BayFirst Financial Corp.",
+  "domain": "bayfirstfinancial.com",
+  "confidence": "verified"
+ },
+ "0001674910": {
+  "company": "VALVOLINE INC",
+  "domain": "valvoline.com",
+  "confidence": "verified"
+ },
+ "0001725430": {
+  "company": "INTELLIGENT BIO SOLUTIONS INC.",
+  "domain": null,
+  "confidence": "unresolved"
+ },
+ "0001808898": {
+  "company": "Benitec Biopharma Inc.",
+  "domain": "benitec.com",
+  "confidence": "verified"
+ },
+ "0001948455": {
+  "company": "Ispire Technology Inc.",
+  "domain": "ispiretechnology.com",
+  "confidence": "verified"
+ },
+ "0001970622": {
+  "company": "USA Rare Earth, Inc.",
+  "domain": "usare.com",
+  "confidence": "bot-walled"
+ },
+ "0001834488": {
+  "company": "N-able, Inc.",
+  "domain": "n-able.com",
+  "confidence": "bot-walled"
+ }
+}

@@ -1,0 +1,26 @@
+# Secrets — never commit
+.env
+
+# Pipeline data: regenerable, large, and contains downloaded filings
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Local tool settings: can contain personal addresses and permission history
+.claude/
+
+# Database files, wherever DB_PATH points (defence in depth beyond data/)
+*.db
+*.db-wal
+*.db-shm
+
+# Screenshots produced by check_showcase.py
+prototype/_check/
