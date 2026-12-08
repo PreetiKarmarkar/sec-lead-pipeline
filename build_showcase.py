@@ -533,6 +533,7 @@ HTML = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SEC Material-Weakness Lead Pipeline</title>
 <meta name="claude:search" content="A single-page walkthrough of a lead-generation pipeline: SEC filings that disclose data-related control weaknesses are collected, filtered, scored by language models, enriched, classified as enterprise or mid-market, and routed with a drafted opener. It shows a funnel, a stage-by-stage walkthrough with real examples, and a clickable list of fifteen leads. Light and dark themes; works on a phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
 <style>__CSS__</style></head><body>
 __BANNER__<div class="wrap"><header><div class="top"><span class="tag">Portfolio prototype · real run data</span>
 <button class="btn" id="theme" type="button">Light / dark</button></div>
